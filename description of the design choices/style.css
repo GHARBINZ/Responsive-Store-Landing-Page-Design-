@@ -1,0 +1,50 @@
+:root {
+    --black: #000000;
+    --off-white: #e8e4dc;
+    --chrome-gradient: linear-gradient(180deg, #fff 0%, #888 50%, #000 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: crosshair;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--off-white);
+    font-family: 'Courier Prime', monospace;
+    overflow-x: hidden;
+}
+
+.doc-section {
+    padding: 10% 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.doc-container h2 {
+    font-family: 'Anton';
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 2.5rem 0 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.doc-label {
+    color: #555;
+    font-size: 0.8rem;
+    margin-bottom: 2rem;
+    display: block;
+    letter-spacing: 3px;
+}
+
+.ME {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
